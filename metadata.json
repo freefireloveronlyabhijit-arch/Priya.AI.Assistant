@@ -1,0 +1,6 @@
+{
+  "name": "Priya AI Assistant",
+  "description": "Real-time, voice-to-voice AI companion Priya, built with high-fidelity Material 3 design, dynamic voice stream, and fast function calling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
